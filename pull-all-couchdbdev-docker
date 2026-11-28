@@ -7,17 +7,16 @@
 # --bootstrap` pulls.
 
 PULL_IMAGES=(
-apache/couchdbci-debian:bookworm-erlang:29.0.6
-apache/couchdbci-debian:bookworm-erlang:28.5.0.6
-apache/couchdbci-debian:bookworm-erlang-27.3.4.18
-apache/couchdbci-debian:bullseye-erlang:27.3.4.18
-apache/couchdbci-debian:trixie-erlang:27.3.4.18
-apache/couchdbci-ubuntu:resolute-erlang-27.3.4.18
-apache/couchdbci-ubuntu:noble-erlang-27.3.4.18
-apache/couchdbci-ubuntu:jammy-erlang-27.3.4.18
-apache/couchdbci-centos:10-erlang-27.3.4.18
-apache/couchdbci-centos:9-erlang-27.3.4.18
-apache/couchdbci-centos:8-erlang-27.3.4.18
+apache/couchdbci-debian:trixie-erlang-29.1.3
+apache/couchdbci-debian:trixie-erlang-28.5.0.9
+apache/couchdbci-debian:bookworm-erlang-27.3.4.20
+apache/couchdbci-debian:trixie-erlang-27.3.4.20
+apache/couchdbci-ubuntu:resolute-erlang-27.3.4.20
+apache/couchdbci-ubuntu:noble-erlang-27.3.4.20
+apache/couchdbci-ubuntu:jammy-erlang-27.3.4.20
+apache/couchdbci-centos:10-erlang-27.3.4.20
+apache/couchdbci-centos:9-erlang-27.3.4.20
+apache/couchdbci-centos:8-erlang-27.3.4.20
 moby/buildkit:buildx-stable-1
 )
 
