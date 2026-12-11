@@ -31,7 +31,7 @@ set -e
 # Defaults updated 2023-03-20
 NODEVERSION=${NODEVERSION:-20}
 ERLANGVERSION=${ERLANGVERSION:-26.2.5.20}
-ELIXIRVERSION=${ELIXIRVERSION:-v1.18.4}
+ELIXIRVERSION=${ELIXIRVERSION:-v1.18.6}
 
 
 # This works if we're not called through a symlink
