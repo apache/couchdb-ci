@@ -31,8 +31,8 @@ ARG js=js
 # Choose whether to install Erlang, default yes
 ARG erlang=erlang
 # Select version of Node, Erlang and Elixir to install
-ARG erlangversion=27.3.4.20
-ARG elixirversion=v1.18.4
+ARG erlangversion=27.3.4.21
+ARG elixirversion=v1.18.6
 ARG nodeversion=24
 
 # Create Jenkins user and group
